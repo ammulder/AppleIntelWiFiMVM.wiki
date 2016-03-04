@@ -1,0 +1,8 @@
+In trying to make this code more manageable, the startup process has to be conceptually streamlined, even if it ultimately ends up with just as many steps.  Here's the plan:
+
+1. Identify the PCI device that was detected by its PCI vendor/device/subdevice IDs
+2. Find the iwl_cfg struct for that device
+3. Create and initialize the iwl_trans PCIe transport
+4. Using features of the transport, possibly override the select iwl_cfg struct (_can this be done sooner?_)
+5. Create and initialize the iwl_drv driver struct
+6. ...
