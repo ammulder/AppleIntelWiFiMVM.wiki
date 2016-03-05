@@ -14,3 +14,10 @@ Here are a couple pages with notes on TODO's and progress.  Right now this all a
 * Specific [[Linux functions that need to be replaced|Linux API Calls]]
 * The huge [[list of things that has to happen to start the driver|iwlwifi Startup]]
 * The [[startup process for the new driver|AppleIntelWiFiMVM Startup]]
+
+## References
+
+* [Searchable Linux source](http://lxr.free-electrons.com/ident)
+* [Searchable OS X kernel (xnu) source](http://fxr.watson.org/fxr/ident?v=xnu-2050.18.24)
+* Currently-used [Linux 4.4.3 source for iwlwifi driver] (https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/tree/drivers/net/wireless/iwlwifi?id=refs/tags/v4.4.3) (NOTE: 4.4.4 has [some minor changes](https://git.kernel.org/cgit/linux/kernel/git/stable/linux-stable.git/diff/drivers/net/wireless/iwlwifi/?id=v4.4.4&id2=v4.4.3&dt=2))
+* [iwlwifi project home page](https://wireless.wiki.kernel.org/en/users/Drivers/iwlwifi), with links to current and latest firmware and etc.
