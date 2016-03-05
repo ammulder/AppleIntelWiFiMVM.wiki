@@ -1,13 +1,16 @@
 This a list of Linux API calls made by the iwlwifi code.  It's not complete; just sort of a scratch pad of what I've noticed and been unable to immediately resolve via pulling in a Linux macro or something.  Bold ones have been addressed, meaning either replaced with something functional via a custom macro or I have a reasonable strategy to replace the specific call every time I come across it.
 - completion variables
 - mutex
-- spin_lock
-- spin_unlock
-- list_head
+- **spinlock_t**  <<map to OSSpinLock from [libkern/OSAtomic.h](https://developer.apple.com/library/prerelease/mac/documentation/System/Reference/OSAtomic_header_reference/)
+- **spin_lock**   <<map to OSSpinLockLock
+- **spin_unlock** <<map to OSSpinLockUnlock
+- **list_head**    << map to queue_entry from  [kern/queue.h](http://fxr.watson.org/fxr/source/osfmk/kern/queue.h?v=xnu-2050.18.24) _Not yet sure whether this is workable_
 - work_struct
 - delayed_work
 - flush_work (function?)
-- wait_queue_head_t
+- **wait_queue_head_t**  << replaced by IOLock (see [IOLocks.h](http://www.opensource.apple.com/source/xnu/xnu-1456.1.26/iokit/IOKit/IOLocks.h)) to use with the following functions
+- wait_event_timeout     << needs a wrapper around IOLockLock and IOLockSleepDeadline (see [wait.h](http://lxr.free-electrons.com/source/include/linux/wait.h#L315))
+- wake_up                << IOLockWakeup
 - rcu_read_lock    [Wikipedia on RCU](https://en.wikipedia.org/wiki/Read-copy-update)
 - rcu_read_unlock
 - rcu_dereference (function or macro?)
