@@ -4,7 +4,7 @@ For the overview and installation instructions, see the main project page at htt
 
 ## Development Blog
 
-Should be going live soon.  Check back for a URL.
+http://osxwifiport.blogspot.com/
 
 ## Development Notes
 
@@ -23,3 +23,4 @@ Here are a couple pages with notes on TODO's and progress.  Right now this all a
 * [iwlwifi project home page](https://wireless.wiki.kernel.org/en/users/Drivers/iwlwifi), with links to current and latest firmware and etc.
 * [Linux driver APIs](https://www.kernel.org/doc/htmldocs/device-drivers/index.html)
 * Prior [BSD port from Linux 3.14.3](http://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/sys/dev/netif/iwm)
+* Previous [port of the BSD 802.11 stack and a proof-of-concept driver](https://github.com/mercurysquad/) and [earlier documentation](http://cnds.eecs.jacobs-university.de/archive/bsc-2011-pvaibhav.pdf) (in PDF)
