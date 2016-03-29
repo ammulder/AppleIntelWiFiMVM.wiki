@@ -18,7 +18,7 @@ Here are a couple pages with notes on TODO's and progress.  Right now this all a
 ## References
 
 * [Searchable Linux source](http://lxr.free-electrons.com/ident)
-* [Searchable OS X kernel (xnu) source](http://fxr.watson.org/fxr/ident?v=xnu-2050.18.24)
+* [Searchable OS X kernel (xnu) source](http://fxr.watson.org/fxr/ident?v=xnu-2050.18.24) (or [browse latest source](http://www.opensource.apple.com/source/xnu/xnu-3248.20.55/))
 * Some OS X docs:
     * [Kernel Programming Guide](https://developer.apple.com/library/mac/documentation/Darwin/Conceptual/KernelProgramming/vm/vm.html#//apple_ref/doc/uid/TP30000905-CH210-BEHJDFCA)
     * [IOKit Device Driver Guidelines](https://developer.apple.com/library/mac/documentation/DeviceDrivers/Conceptual/WritingDeviceDriver/Introduction/Intro.html#//apple_ref/doc/uid/TP30000694)
