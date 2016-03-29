@@ -35,7 +35,7 @@ This a list of Linux API calls made by the iwlwifi code.  It's not complete; jus
 - flush_work (function?)
 - completion variables
 - mutex
-- **list_head**    << map to queue_entry from  [kern/queue.h](http://fxr.watson.org/fxr/source/osfmk/kern/queue.h?v=xnu-2050.18.24) _Not yet sure whether this is workable_
+- **list_head**    << map to queue_entry from  [kern/queue.h](http://fxr.watson.org/fxr/source/osfmk/kern/queue.h?v=xnu-2050.18.24) _Not yet sure whether this is workable_; another option [bsd/sys/queue.h](http://fxr.watson.org/fxr/source/bsd/sys/queue.h?v=xnu-2050.18.24)
 - rcu_read_lock    [Wikipedia on RCU](https://en.wikipedia.org/wiki/Read-copy-update)
 - rcu_read_unlock
 - rcu_dereference (function or macro?)
